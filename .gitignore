@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Environment
+.env
+venv/
+.env.local
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# macOS
+.DS_Store
