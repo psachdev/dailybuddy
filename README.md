@@ -10,7 +10,7 @@ No Python. No Docker. No fuss. Just download the binary, add your key, and go.
 
 - Busy professionals who want a lightweight daily briefing.
 - AI tinkerers who’d rather double‑click than deal with dependencies.
-- Readers of [Fun AI Buddy](https://funai buddy.com) – this is the hands‑on companion to my blog post.
+- Readers of [Fun AI Buddy](https://funaibuddy.com) – this is the hands‑on companion to my blog post.
 
 ---
 
